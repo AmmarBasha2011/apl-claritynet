@@ -1,0 +1,20 @@
+{
+  "name": "claritynet",
+  "package": "claritynet",
+  "version": "1.0.0",
+  "title": "مكتبة claritynet — مكتبة claritynet للغة APL للغة APL",
+  "description": "مكتبة claritynet للغة APL. كلمات عربية للغة APL تلف حزمة claritynet.",
+  "entry": "claritynet_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "claritynet"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "claritynet"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-claritynet"
+}
